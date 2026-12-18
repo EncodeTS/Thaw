@@ -26,6 +26,7 @@ the items under New and Fixed.
 
 ### Fixed
 
+- Fixed items dragged back to Visible returning to Hidden after a wide menu bar item fails to fit beside the notch on macOS 27.
 - Fixed running menu bar items folded behind macOS's native overflow arrow disappearing from Layout on macOS 27.
 - Thaw no longer crashes now and then when another app comes to the front, for example to take a screenshot.
 
